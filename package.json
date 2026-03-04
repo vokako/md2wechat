@@ -1,0 +1,15 @@
+{
+  "name": "md2wechat",
+  "version": "1.0.0",
+  "description": "Convert Markdown to WeChat-compatible rich text HTML",
+  "type": "module",
+  "bin": {
+    "md2wechat": "./src/index.js"
+  },
+  "dependencies": {
+    "beautiful-mermaid": "^1.1.3",
+    "commander": "^12.0.0",
+    "highlight.js": "^11.9.0",
+    "marked": "^12.0.0"
+  }
+}
